@@ -1,12 +1,12 @@
 {
-  "totalSolved": 15,
+  "totalSolved": 16,
   "currentStreak": 1,
   "maxStreak": 3,
-  "lastSyncDate": "2026-11-21",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-02",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 4,
-    "medium": 9,
+    "medium": 10,
     "hard": 1,
     "basic": 1
   },
@@ -25,7 +25,8 @@
     "LeetCode_Count_Good_Numbers": true,
     "GeeksForGeeks_Subsequence_with_Sum_K": true,
     "GeeksForGeeks_Count_Subsets_with_Sum": true,
-    "GeeksForGeeks_Consecutive_1's_not_allowed": true
+    "GeeksForGeeks_Consecutive_1's_not_allowed": true,
+    "LeetCode_Generate_Parentheses": true
   },
   "activityHistory": {
     "2026-11-02": 1,
@@ -37,10 +38,10 @@
     "2026-11-15": 2,
     "2026-11-17": 1,
     "2026-11-19": 2,
-    "2026-11-21": 2
+    "2026-11-21": 2,
+    "2026-12-02": 1
   },
   "todayProblems": [
-    "Count Subsets with Sum",
-    "Consecutive 1's not allowed"
+    "Generate Parentheses"
   ]
 }
