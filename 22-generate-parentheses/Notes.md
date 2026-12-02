@@ -1,1 +1,1 @@
-<h2>generate-parentheses Notes</h2><hr>[ Time taken: 9m 19s ]
+<h2>generate-parentheses Notes</h2><hr>[ Time taken: 12m 2s ]
