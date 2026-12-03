@@ -16,3 +16,4 @@
 | 14 | [Count Subsets with Sum](./GeeksForGeeks/Medium/Count%20Subsets%20with%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1) | Medium | 21 Nov 2026 | 08:14 am |
 | 15 | [Consecutive 1's not allowed](./GeeksForGeeks/Medium/Consecutive%201's%20not%20allowed) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/consecutive-1s-not-allowed1912/1) | Medium | 21 Nov 2026 | 10:38 am |
 | 16 | [Generate Parentheses](./LeetCode/Medium/Generate%20Parentheses) | [LeetCode](https://leetcode.com/problems/generate-parentheses/) | Medium | 02 Dec 2026 | 08:22 pm |
+| 17 | [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-subarray/) | Medium | 03 Dec 2026 | 10:14 pm |
