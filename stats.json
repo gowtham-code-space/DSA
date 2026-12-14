@@ -1,13 +1,13 @@
 {
-  "totalSolved": 18,
+  "totalSolved": 19,
   "currentStreak": 1,
   "maxStreak": 3,
-  "lastSyncDate": "2026-12-06",
+  "lastSyncDate": "2026-12-14",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 4,
     "medium": 12,
-    "hard": 1,
+    "hard": 2,
     "basic": 1
   },
   "syncedProblems": {
@@ -28,7 +28,8 @@
     "GeeksForGeeks_Consecutive_1's_not_allowed": true,
     "LeetCode_Generate_Parentheses": true,
     "LeetCode_Maximum_Subarray": true,
-    "LeetCode_Combination_Sum": true
+    "LeetCode_Combination_Sum": true,
+    "LeetCode_Merge_k_Sorted_Lists": true
   },
   "activityHistory": {
     "2026-11-02": 1,
@@ -43,9 +44,10 @@
     "2026-11-21": 2,
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-14": 1
   },
   "todayProblems": [
-    "Combination Sum"
+    "Merge k Sorted Lists"
   ]
 }
