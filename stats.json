@@ -1,13 +1,13 @@
 {
-  "totalSolved": 19,
-  "currentStreak": 1,
+  "totalSolved": 20,
+  "currentStreak": 2,
   "maxStreak": 3,
-  "lastSyncDate": "2026-12-14",
+  "lastSyncDate": "2026-12-15",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 4,
     "medium": 12,
-    "hard": 2,
+    "hard": 3,
     "basic": 1
   },
   "syncedProblems": {
@@ -29,7 +29,8 @@
     "LeetCode_Generate_Parentheses": true,
     "LeetCode_Maximum_Subarray": true,
     "LeetCode_Combination_Sum": true,
-    "LeetCode_Merge_k_Sorted_Lists": true
+    "LeetCode_Merge_k_Sorted_Lists": true,
+    "LeetCode_Longest_Valid_Parentheses": true
   },
   "activityHistory": {
     "2026-11-02": 1,
@@ -45,9 +46,10 @@
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-06": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   },
   "todayProblems": [
-    "Merge k Sorted Lists"
+    "Longest Valid Parentheses"
   ]
 }
