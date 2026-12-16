@@ -21,3 +21,4 @@
 | 19 | [Merge k Sorted Lists](./LeetCode/Hard/Merge%20k%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | 14 Dec 2026 | 11:17 pm |
 | 20 | [Longest Valid Parentheses](./LeetCode/Hard/Longest%20Valid%20Parentheses) | [LeetCode](https://leetcode.com/problems/longest-valid-parentheses/) | Hard | 15 Dec 2026 | 04:46 pm |
 | 21 | [Min Stack](./LeetCode/Medium/Min%20Stack) | [LeetCode](https://leetcode.com/problems/min-stack/) | Medium | 15 Dec 2026 | 05:16 pm |
+| 22 | [Maximum Frequency Stack](./LeetCode/Hard/Maximum%20Frequency%20Stack) | [LeetCode](https://leetcode.com/problems/maximum-frequency-stack/) | Hard | 16 Dec 2026 | 09:26 pm |
