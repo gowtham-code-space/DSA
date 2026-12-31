@@ -23,3 +23,4 @@
 | 21 | [Min Stack](./LeetCode/Medium/Min%20Stack) | [LeetCode](https://leetcode.com/problems/min-stack/) | Medium | 15 Dec 2026 | 05:16 pm |
 | 22 | [Maximum Frequency Stack](./LeetCode/Hard/Maximum%20Frequency%20Stack) | [LeetCode](https://leetcode.com/problems/maximum-frequency-stack/) | Hard | 16 Dec 2026 | 09:26 pm |
 | 23 | [Zigzag Conversion](./LeetCode/Medium/Zigzag%20Conversion) | [LeetCode](https://leetcode.com/problems/zigzag-conversion/) | Medium | 24 Dec 2026 | 12:22 am |
+| 24 | [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) | [LeetCode](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | 31 Dec 2026 | 10:17 am |
